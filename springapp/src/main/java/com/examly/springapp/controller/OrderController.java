@@ -25,6 +25,11 @@ public class OrderController {
     public OrderController(OrderService orderService) {
         this.orderService = orderService;
     }
+  @GetMapping("/")
+  public String home()
+  {
+    return "backendworking";
+  }
 
     @PostMapping
     public ResponseEntity<?> createOrder(@Valid @RequestBody OrderRequest orderRequest, BindingResult bindingResult) {

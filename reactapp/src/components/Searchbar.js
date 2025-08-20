@@ -14,7 +14,7 @@ export default function SearchBar() {
           <option value="dairy">Dairy</option>
           <option value="snacks">Snacks</option>
           <option value="essentials">Essentials</option>
-          <option value="grains">grains</option>
+          <option value="grains">Grains</option>
         </select>
 
         <input
