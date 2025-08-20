@@ -1,8 +1,8 @@
-/* optional but helps sizing be consistent everywhere */
+/*
 * { box-sizing: border-box; }
 
 .search-bar {
-  margin-top: 70px;         /* clears fixed navbar */
+ 
   margin-bottom: 50px;
   display: flex;
   justify-content: center;
@@ -14,37 +14,34 @@
   height: 35px;
   width: min(480px, 90%);
   background: #fff;
-  border: 2px solid #000;   /* single, straight black border */
-  border-radius: 10px;      /* rounded corners for the whole bar */
-  overflow: hidden;         /* clip inner corners perfectly */
+  border: 1.5px solid #000;  
+  border-radius: 7px;      
+  overflow: hidden;         
 }
 
-/* left segment */
 .search-category {
   height: 100%;
   border: 0;   
-  padding-left: 10px;             /* no own border */
+  padding-left: 10px;             
  
   background: #e6e6e6;
   font-size: 14px;
-  border-right: 2px solid #d1d1d1; /* neat separator line */
+  border-right: 2px solid #d1d1d1; 
   outline: none;
 }
 
-/* middle segment */
 .search-input {
   flex: 1;
   height: 100%;
-  border: 0;                /* no own border */
+  border: 0;                
   padding: 0 12px;
   font-size: 14px;
   outline: none;
 }
 
-/* right segment */
 .search-button {
   height: 100%;
-  border: 0;                /* no own border */
+  border: 0;               
   padding: 0 14px;
   background: #ff0000;
   cursor: pointer;
@@ -57,4 +54,70 @@
   transform:scale(1.25);
   transition:transform 0.2s ease;
 }
+*/
 
+
+
+
+
+/* Searchbar.css - Fixed */
+.search-bar {
+  margin-top: 70px; /* Account for fixed navbar */
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  height: 35px;
+  width: min(480px, 100%);
+  background: #fff;
+  border: 1.5px solid #000;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.search-category {
+  height: 100%;
+  border: 0;
+  padding-left: 10px;
+  background: #e6e6e6;
+  font-size: 14px;
+  border-right: 2px solid #d1d1d1;
+  outline: none;
+}
+
+.search-input {
+  flex: 1;
+  height: 100%;
+  border: 0;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-button {
+  height: 100%;
+  border: 0;
+  padding: 0 14px;
+  background: #ff0000;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+
+
+.search-button:hover .sb {
+
+  transform: scale(1.25);
+  transition: transform 0.2s ease;
+}

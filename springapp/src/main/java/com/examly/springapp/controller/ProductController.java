@@ -45,11 +45,12 @@ public class ProductController {
         Product created = productService.createProduct(product);
         return ResponseEntity.status(HttpStatus.CREATED).body(created);
     }
-    @GetMapping("/")
-    public String home()
-    {
-        return "backendworking";
-    }
+
+
+
+
+
+
 
     @GetMapping("/category/{category}")
     public ResponseEntity<List<Product>> getProductsByCategory(@PathVariable String category) {

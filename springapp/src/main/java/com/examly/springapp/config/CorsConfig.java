@@ -1,3 +1,32 @@
+/*package com.examly.springapp.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.web.servlet.config.annotation.CorsRegistry;
+import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
+
+@Configuration
+public class CorsConfig {
+    @Bean
+    public WebMvcConfigurer corsConfigurer() {
+        return new WebMvcConfigurer() {
+            @Override
+            public void addCorsMappings(CorsRegistry registry) {
+                registry.addMapping("/**")
+                        .allowedOrigins("http://localhost:3000","https://localhost:8080")
+                        .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
+                        .allowedHeaders("*")
+                        .allowCredentials(true)
+                        .maxAge(3600);
+            }
+        };
+    }
+}*/
+
+
+
+
+
 package com.examly.springapp.config;
 
 import org.springframework.context.annotation.Bean;
@@ -13,7 +42,11 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                        .allowedOrigins("http://localhost:3000","https://8080-edddfafdbeffbdceabdbdeedaaaefdebaefebbf.premiumproject.examly.io/")
+                        .allowedOrigins(
+                                "http://localhost:3000",
+                                "http://localhost:8081",
+                                "https://8081-edddfafdbeffbdceabdbdeedaaaefdebaefebbf.premiumproject.examly.io"
+                        )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
                         .allowCredentials(true)
@@ -22,3 +55,4 @@ public class CorsConfig {
         };
     }
 }
+
